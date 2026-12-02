@@ -69,7 +69,7 @@ EUR/USD, USD account, balance 1,000, risk 1%, stop 20 pips, spread 0.1 pip, comm
 | Pip value per 1.00 lot | 10.00 USD |
 | Maximum safe lot size | 0.04 lots |
 | Risk at safe size | 8.28 USD (stop 8.00 + spread 0.04 + commission 0.24) |
-| Notional (at 1 EUR = 1.089 USD) | 4,356.00 USD |
+| Notional (at 1 EUR = 1.089 USD) | 4,355.60 USD |
 | Margin | 145.19 USD |
 <img width="1917" height="1032" alt="image" src="https://github.com/user-attachments/assets/7ce54ec7-a5fe-4710-840a-b57bcc714b76" />
 
